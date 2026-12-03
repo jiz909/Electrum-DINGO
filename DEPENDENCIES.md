@@ -1,4 +1,4 @@
-# Sources for the Windows distribution
+# Sources for the Windows distribution 
 
 This source tree includes the wallet and its Windows build scripts. The list below links to sources for the pinned dependencies, including build tools. License texts are in the licenses directory.
 
